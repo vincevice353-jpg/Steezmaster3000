@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Steezmaster3000</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #0e0e0e;
+      color: #eaeaea;
+      font-family: Helvetica, Arial, sans-serif;
+    }
+
+    header {
+      padding: 60px 20px 30px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 32px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 12px;
+      opacity: 0.6;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      padding: 20px;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    .item {
+      position: relative;
+      overflow: hidden;
+      background: #000;
+    }
+
+    .item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: contrast(1.05) saturate(1.1);
+      transition: transform 0.4s ease, opacity 0.4s ease;
+    }
+
+    .item:hover img {
+      transform: scale(1.05);
+      opacity: 0.9;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 12px;
+      opacity: 0.4;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Steezmaster3000</h1>
+    <p>Personal Archive / Portfolio</p>
+  </header>
+
+  <section class="grid">
+    <div class="item">
+      <img src="AF770472-25FC-4514-B916-A8536F312956.jpeg" alt="">
+    </div>
+
+    <div class="item">
+      <img src="9BFB10E8-12E2-411D-AB5D-89D81F0DE99C.jpeg" alt="">
+    </div>
+
+    <div class="item">
+      <img src="0A840C1C-B524-4C6E-B46A-2CD108798BF8.jpeg" alt="">
+    </div>
+
+    <div class="item">
+      <img src="2BE26451-7592-4E1F-B20E-FA2486045038.jpeg" alt="">
+    </div>
+
+    <div class="item">
+      <img src="6A71A76A-AA38-4F59-8C7E-64CB33DEDFDA.jpeg" alt="">
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Steezmaster3000
+  </footer>
+
+</body>
+</html>
